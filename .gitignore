@@ -1,0 +1,5 @@
+uploads
+.idea
+*.iml
+node_modules
+random.bin

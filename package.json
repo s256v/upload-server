@@ -1,0 +1,19 @@
+{
+  "name": "upload-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sergey Vakhnin",
+  "license": "ISC",
+  "description": "Large file upload with node-fetch HTTP Client",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "express": "^5.1.0",
+    "form-data": "^4.0.4",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2"
+  }
+}
